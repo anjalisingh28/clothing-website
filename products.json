@@ -1,0 +1,150 @@
+{
+    "products":[
+        {
+            "id": 1,
+            "name": "Black Hoddie",
+            "price": 2999,
+            "colors":"black",
+            "category": "hoodie",
+            "image": "images/black_hoddie.jpg",
+            "rating": 4.3
+        },
+        {
+            "id": 2,
+            "name": "Blue Hoddie",
+            "price": 2000,
+            "colors":"blue",
+            "category": "hoodie",
+            "image": "images/blue_hoodie.jpg",
+            "rating": 4.2
+        },
+        {
+            "id": 3,
+            "name": "Grey Hoddie",
+            "price": 1500,
+            "colors":"grey",
+            "category": "hoodie",
+            "image": "images/grey_hoodie.jpg",
+            "rating": 3.7
+        },
+        {
+            "id": 4,
+            "name": "Pink Hoddie",
+            "price": 2500,
+            "colors":"pink",
+            "category": "hoodie",
+            "image": "images/pink_hoodie.jpg",
+            "rating": 3.9
+        },
+        {
+            "id": 5,
+            "name": "White Hoddie",
+            "price": 2000,
+            "colors":"white",
+            "category": "hoodie",
+            "image": "images/white_hoodie.jpg",
+            "rating": 4.1
+        },
+        {
+            "id": 6,
+            "name": "Black Shoes",
+            "price": 999,
+            "colors":"black",
+            "category": "shoes",
+            "image": "images/blackshoes.jpg",
+            "rating": 4.7
+        },
+        {
+            "id": 7,
+            "name": "Blue Shoes",
+            "price": 1500,
+            "colors":"blue",
+            "category": "shoes",
+            "image": "images/blueshoes.jpg",
+            "rating": 4.5
+        },
+        {
+            "id": 8,
+            "name": "Blue Lofer Shoes",
+            "price": 1000,
+            "colors":"blue",
+            "category": "shoes",
+            "image": "images/blue_lofer_shoes.jpg",
+            "rating": 4.2
+        },
+        {
+            "id": 9,
+            "name": "White Shoes",
+            "price": 5000,
+            "colors":"white",
+            "category": "shoes",
+            "image": "images/white_shoes.jpg",
+            "rating": 4.3
+        },
+        {
+            "id": 10,
+            "name": "Black T-shirt",
+            "price": 1500,
+            "colors":"black",
+            "category": "t-shirt",
+            "image": "images/black_t-shirt.jpg",
+            "rating": 4.8
+        },
+        {
+            "id": 11,
+            "name": "Grey T-shirt",
+            "price": 500,
+            "colors":"grey",
+            "category": "t-shirt",
+            "image": "images/grey_t-shirt.jpg",
+            "rating": 4.2
+        },
+        {
+            "id": 12,
+            "name": "Olive green T-shirt",
+            "price": 700,
+            "colors":"olive green",
+            "category": "t-shirt",
+            "image": "images/olive_green_t-shirt.jpg",
+            "rating": 4.1
+        },
+        {
+            "id": 13,
+            "name": "orange T-shirt",
+            "price": 1500,
+            "colors":"orange",
+            "category": "t-shirt",
+            "image": "images/orange_t-shirt.jpg",
+            "rating": 3.9
+        },
+        {
+            "id": 14,
+            "name": "peach T-shirt",
+            "price": 1800,
+            "colors":"peach",
+            "category": "t-shirt",
+            "image": "images/peach_t-shirt.jpg",
+            "rating": 4.5
+        },
+        {
+            "id": 15,
+            "name": "pink T-shirt",
+            "price": 1500,
+            "colors":"pink",
+            "category": "t-shirt",
+            "image": "images/pink_t-shirt.jpg",
+            "rating": 4.2
+        },
+        {
+            "id": 16,
+            "name": "white T-shirt",
+            "price": 1500,
+            "colors":"white",
+            "category": "t-shirt",
+            "image": "images/white_t-shirt.jpg",
+            "rating": 4.1
+        }
+    
+
+    ]
+}

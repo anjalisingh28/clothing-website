@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>clothing Website</title>
+    <style>
+        body{
+            background-color: #fff;
+            color:#000000;
+            transition: 0.3s;
+        }
+        body.dark{
+            background-color: #121212;
+            color: #ffffff;
+        }
+        body.dark .card{
+            background-color: #1e1e1e;
+            border-color: #444;
+        }
+        #productContainer{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        input,select{
+            width: 20%;
+            font-size: 20px;
+            padding: 10px;
+            margin-right: 10px;
+        }
+        .card{
+            background-color: #f9f9f9;
+            width: 300px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin: 10px;
+        }
+        img{
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+        #themeToggle{
+            width: 10%;
+            padding: 8px 12px;
+            margin-bottom: 15px;
+            cursor: pointer;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="font-size: 30px;">Products</h2>
+    <div style="margin-bottom: 20px;">
+        <input type="text" id="searchInput" placeholder="Search product by name">
+        <select id="categoryFilter">
+            <option value="all">All categories</option>
+            <option value="hoodie">Hoodies</option>
+            <option value="shoes">shoes</option>
+            <option value="t-shirt">T-shirt</option>
+        </select>
+
+        <select id="colorFilter">
+            <option value="all">All colors</option>
+            <option value="black">Black</option>
+            <option value="blue">Blue</option>
+            <option value="white">White</option>
+            <option value="grey">Grey</option>
+            <option value="olive green">Olive green</option>
+            <option value="peach">Peach</option>
+            <option value="pink">Pink</option>
+        </select>
+        <select id="priceFilter">
+            <option value="all">All Prices</option>
+            <option value="low">Below 1000</option>
+            <option value="mid">₹1000-₹3000</option>
+            <option value="high">Above ₹3000</option>
+        </select>
+        <button id="themeToggle">Dark</button>
+    </div>
+    
+
+        <div id="productContainer"></div>
+        <script src="script.js"></script>
+    
+</body>
+</html>
